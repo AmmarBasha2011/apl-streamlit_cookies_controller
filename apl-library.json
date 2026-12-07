@@ -2,7 +2,7 @@
   "name": "streamlit_cookies_controller",
   "package": "streamlit-cookies-controller",
   "version": "1.0.0",
-  "title": "مكتبة streamlit_cookies_controller — مكتبة streamlit_cookies_controller للغة APL للغة APL",
+  "title": "مكتبة streamlit_cookies_controller للغة APL",
   "description": "مكتبة streamlit_cookies_controller للغة APL. كلمات عربية للغة APL تلف حزمة streamlit_cookies_controller.",
   "entry": "streamlit_cookies_controller_funcs.py",
   "license": "PSF-2.0",
